@@ -1,0 +1,11 @@
+[33mcommit 7d97b14db9976765f4cdd09f3aeffbf42f136db3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Author: muhammad <muhammadarhamwaqarahmed27@gmail.com>
+Date:   Tue Feb 24 13:29:23 2026 +0530
+
+    feat: initialize backend with Express, add authentication and issue routes
+    
+    - Created package.json with dependencies and scripts for the project.
+    - Implemented authentication routes for user registration, login, and profile retrieval.
+    - Added issue routes for creating, retrieving, and updating civic issues.
+    - Set up server with Express, including middleware for error handling and CORS.
+    - Established database connection and server listening on specified port.
